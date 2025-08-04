@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact | GlamBeauty</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <style>
+  .dark-mode {
+  background-color: #222;
+  color: #f2f3f2;
+}
+  </style>
+</head>
+<body>
+  <button onclick="toggleDarkMode()">🌓 Toggle Dark Mode</button>
+  <script>
+    function toggleDarkMode() {
+      document.body.classList.toggle("dark-mode");
+    }
+  </script>
+  <header>
+    <div class="logo">GlamBeauty</div>
+    <nav>
+      <a href="home page.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="contact.html">Contact</a>
+      <a href="wishlist.html">Wishlist</a>
+      <a href="login.html">Login</a>
+    </nav>
+  </header>
+
+  <section>
+    <h2>Contact & Support</h2>
+    <h2>If you have any questions, feedback, or need assistance with a product, please fill out the form below. Our support assistants <strong>Gajen</strong>, <strong>Raj</strong>, or <strong>Kavitha</strong> will get back to you as soon as possible.</h2>
+    <form action="#" method="post">
+      <label for="name">Name:</label><br>
+      <input type="text" id="name" name="name" required><br><br>
+
+      <label for="email">Email:</label><br>
+      <input type="email" id="email" name="email" required><br><br>
+
+      <label for="message">Your Message:</label><br>
+      <textarea id="message" name="message" rows="5" required></textarea><br><br>
+
+      <button type="submit" class="btn">Submit Inquiry</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 GlamBeauty. All rights reserved.</p>
+  </footer>
+</body>
+</html>
